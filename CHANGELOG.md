@@ -1,3 +1,7 @@
+# 1.0.1
+
+- Fixed README visual showcase images with absolute URLs for reliable rendering on GitHub and pub.dev.
+
 # 1.0.0
 
 Initial production release of `slider_card_kit_commerce`.

@@ -25,7 +25,7 @@ If you find this library helpful and want to support its development, you can bu
 
 |                                     Large Hero                                     |                                 Standard Grid                                 |                                   List View                                   |                                    Mini Carousel                                    |
 | :--------------------------------------------------------------------------------: | :---------------------------------------------------------------------------: | :---------------------------------------------------------------------------: | :---------------------------------------------------------------------------------: |
-| <img src="assets/images/storefront_slider.png" width="180" height="250" style=""/> | <img src="assets/images/product_grid.png" width="180" height="250" style=""/> | <img src="assets/images/product_list.png" width="180" height="250" style=""/> | <img src="assets/images/mini_card_showcase.png" width="180" height="250" style=""/> |
+| <img src="https://raw.githubusercontent.com/dimassfeb-09/slider_card_kit_commerce/main/assets/images/storefront_slider.png" width="180" height="250" style=""/> | <img src="https://raw.githubusercontent.com/dimassfeb-09/slider_card_kit_commerce/main/assets/images/product_grid.png" width="180" height="250" style=""/> | <img src="https://raw.githubusercontent.com/dimassfeb-09/slider_card_kit_commerce/main/assets/images/product_list.png" width="180" height="250" style=""/> | <img src="https://raw.githubusercontent.com/dimassfeb-09/slider_card_kit_commerce/main/assets/images/mini_card_showcase.png" width="180" height="250" style=""/> |
 
 ---
 
@@ -33,7 +33,7 @@ If you find this library helpful and want to support its development, you can bu
 
 |                                    Layout Showcase                                    |                                     Custom Color Palette                                     |
 | :-----------------------------------------------------------------------------------: | :------------------------------------------------------------------------------------------: |
-| <img src="assets/images/layout_showcase.png" width="380" alt="Full Layout Preview" /> | <img src="assets/images/custom_color_showcase.png" width="380" alt="Custom Style Preview" /> |
+| <img src="https://raw.githubusercontent.com/dimassfeb-09/slider_card_kit_commerce/main/assets/images/layout_showcase.png" width="380" alt="Full Layout Preview" /> | <img src="https://raw.githubusercontent.com/dimassfeb-09/slider_card_kit_commerce/main/assets/images/custom_color_showcase.png" width="380" alt="Custom Style Preview" /> |
 
 ---
 
